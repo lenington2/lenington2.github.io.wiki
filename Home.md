@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Aplicativo Convenio</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="css/simple-sidebar.css" rel="stylesheet">
+
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+<body background="fondo.jpg">
+<body>
+
+    <div id="wrapper">
+
+        <!-- Sidebar -->
+        <div id="sidebar-wrapper">
+            <ul class="sidebar-nav">
+                <li class="sidebar-brand">
+                    <a href="#">
+                        
+                    </a>
+                </li>
+                <li>
+                    <a href="meteorologia.php">Meteorología</a>
+                </li>
+                <li>
+                    <a href="hidrologia.php">Hidrología</a>
+                </li>
+                <li>
+                    <a href="Reportes.php">Informes</a>
+                </li>
+                <li>
+                    <a href="http://hydras3.ideam.gov.co/LOGIN.htm">Automáticas</a>
+                </li>
+                <li>
+                   
+            </ul>
+        </div>
+        <!-- /#sidebar-wrapper -->
+
+        <!-- Page Content -->
+      
+        
+        <div id="page-content-wrapper">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <h2>Consulta de información Hidro-Meteorológica de estaciones Convenio IDEAM - CERREJON</h2>
+                        <p>Este aplicativo fue realizado para la consulta de información hidrológica y meteorológica de las estaciones del convenio IDEAM CERREJON</p>
+                        <p>Actualmente el convenio IDEAM - CERREJON cuenta con cinco (5) estaciones meteorológica y diez  (10) estaciones hidrológicas, las cuales se encuentran categorizadas de la siguiente forma:</p>
+                         <p>Climatológica principal (CP) = 2 Estaciones</p>
+                         <p>Meteorológica especial (ME) = 1 Estación</p>
+                         <p>Pluviográficas (PG) = 2 Estaciónes</p>
+                         <p>Limnigráficas (LG) = 7 Estaciónes</p>
+                         <p>Limnimétricas (LM) = 3 Estaciónes</p>
+                       <dl class="dl-horizontal">
+                    
+        <div class="container text-center">
+<h3></h3>
+
+   
+    </div>
+     <br>
+                     </div>
+            </div>
+        </div>
+    <!-- jQuery -->
+    <script src="js/jquery.js"></script>
+
+    <!-- Bootstrap Core JavaScript -->
+    <script src="js/bootstrap.min.js"></script>
+
+    <!-- Menu Toggle Script -->
+    <script>
+    $("#menu-toggle").click(function(e) {
+        e.preventDefault();
+        $("#wrapper").toggleClass("toggled");
+    });
+    </script>
+    <br>
+<div class="container text-center">
+<p class="bg-primary">Proyecto Realizado Por Lenington Cantillo. Tecnico Adm.  IDEAM Area Ope 02 Barranquilla  </p>
+
+</body>
+
+</html>
+
